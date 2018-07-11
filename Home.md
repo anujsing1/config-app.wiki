@@ -9,6 +9,8 @@ do
 while(swap)
 
 worst case complexity O(n2)
+
+
 2) selection sort
 for index -> 0 to index < n-1
    temp <- i
